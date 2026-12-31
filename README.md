@@ -1,2 +1,1 @@
-# mu-legend-rustic
-APK do Mu Legend Rustic
+# abobora-quantica-77
